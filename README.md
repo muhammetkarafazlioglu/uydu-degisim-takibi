@@ -14,7 +14,8 @@ summers of 2019 and 2026 using Sentinel-2 imagery.
 |---|---|---|
 | 413.8 ha | 98.9 ha | -314.9 ha |
 
-![Change map](map.png)
+<img width="831" height="557" alt="Change map" src="https://github.com/user-attachments/assets/3c4459c5-f8ff-4fc5-956d-4afdf994c7f6" />
+
 
 Red: loss. Blue: gain.
 
